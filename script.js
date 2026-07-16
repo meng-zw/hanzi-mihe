@@ -111,7 +111,7 @@ async function send() {
 
 sendBtn.onclick = send;
 answerEl.addEventListener("keydown", (e) => {
-  if (e.key === "Enter") send();
+  if (e.key === "Enter" && !e.isComposing && e.keyCode !== 229) send();
 });
 newGameBtn.onclick = newGame;
 
